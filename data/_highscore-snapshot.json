@@ -17,16 +17,16 @@
 				"name": "Solutionnnyy",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1700,
-				"value": 81694826667
+				"level": 1703,
+				"value": 82059404002
 			},
 			{
 				"rank": 3,
 				"name": "True Hemaa",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1688,
-				"value": 79933712549
+				"level": 1689,
+				"value": 80057290917
 			},
 			{
 				"rank": 4,
@@ -34,15 +34,15 @@
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
 				"level": 1680,
-				"value": 78785090887
+				"value": 78852234922
 			},
 			{
 				"rank": 5,
 				"name": "Saintu",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1647,
-				"value": 74229003571
+				"level": 1648,
+				"value": 74419243731
 			},
 			{
 				"rank": 6,
@@ -50,55 +50,55 @@
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
 				"level": 1622,
-				"value": 70865754619
+				"value": 70928480960
 			},
 			{
 				"rank": 7,
 				"name": "Byoniic",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1620,
-				"value": 70664114392
+				"level": 1621,
+				"value": 70810158975
 			},
 			{
 				"rank": 8,
 				"name": "Og Kiedos",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1613,
-				"value": 69804083185
+				"level": 1614,
+				"value": 69885377445
 			},
 			{
 				"rank": 9,
 				"name": "Illmu",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1530,
-				"value": 59477818797
+				"level": 1531,
+				"value": 59636827326
 			},
 			{
 				"rank": 10,
 				"name": "Daisuki Ito",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1467,
-				"value": 52404177145
+				"level": 1468,
+				"value": 52551483226
 			},
 			{
 				"rank": 11,
 				"name": "Xardasek The Almighty",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1448,
-				"value": 50409679341
+				"level": 1449,
+				"value": 50570660004
 			},
 			{
 				"rank": 12,
 				"name": "Goat of Game",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1389,
-				"value": 44493261377
+				"level": 1390,
+				"value": 44634111869
 			},
 			{
 				"rank": 13,
@@ -106,15 +106,15 @@
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
 				"level": 1387,
-				"value": 44328623984
+				"value": 44343980880
 			},
 			{
 				"rank": 14,
 				"name": "Ykk",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1376,
-				"value": 43293256018
+				"level": 1377,
+				"value": 43327285186
 			},
 			{
 				"rank": 15,
@@ -122,7 +122,7 @@
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
 				"level": 1361,
-				"value": 41879793129
+				"value": 41883378204
 			},
 			{
 				"rank": 16,
@@ -130,15 +130,15 @@
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
 				"level": 1339,
-				"value": 39869667998
+				"value": 39886419998
 			},
 			{
 				"rank": 17,
 				"name": "Forever Jaded",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1306,
-				"value": 37013310168
+				"level": 1307,
+				"value": 37079255711
 			},
 			{
 				"rank": 18,
@@ -146,10 +146,18 @@
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
 				"level": 1301,
-				"value": 36587839040
+				"value": 36616286572
 			},
 			{
 				"rank": 19,
+				"name": "Rushikov",
+				"vocation": "Master Sorcerer",
+				"world": "Vunira",
+				"level": 1297,
+				"value": 36251690271
+			},
+			{
+				"rank": 20,
 				"name": "Darklight Cow",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
@@ -157,28 +165,20 @@
 				"value": 36212158234
 			},
 			{
-				"rank": 20,
-				"name": "Rushikov",
-				"vocation": "Master Sorcerer",
-				"world": "Vunira",
-				"level": 1296,
-				"value": 36159827469
-			},
-			{
 				"rank": 21,
 				"name": "Goosleep",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
 				"level": 1262,
-				"value": 33361504041
+				"value": 33380697415
 			},
 			{
 				"rank": 22,
 				"name": "Jidler",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1257,
-				"value": 32947296698
+				"level": 1258,
+				"value": 33084594541
 			},
 			{
 				"rank": 23,
@@ -186,31 +186,31 @@
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
 				"level": 1216,
-				"value": 29872871729
+				"value": 29861640145
 			},
 			{
 				"rank": 24,
 				"name": "Hardcor",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1212,
-				"value": 29543103266
+				"level": 1213,
+				"value": 29609628512
 			},
 			{
 				"rank": 25,
 				"name": "Aka Siretth",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1199,
-				"value": 28603117872
+				"level": 1200,
+				"value": 28656547051
 			},
 			{
 				"rank": 26,
 				"name": "Gustavo Loco",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1195,
-				"value": 28350799799
+				"level": 1196,
+				"value": 28396012420
 			},
 			{
 				"rank": 27,
@@ -218,7 +218,7 @@
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
 				"level": 1185,
-				"value": 27625776095
+				"value": 27660091790
 			},
 			{
 				"rank": 28,
@@ -226,7 +226,7 @@
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
 				"level": 1177,
-				"value": 27038694853
+				"value": 27066364210
 			},
 			{
 				"rank": 29,
@@ -241,24 +241,24 @@
 				"name": "Bolas Malice",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1173,
-				"value": 26815221293
+				"level": 1176,
+				"value": 27004841335
 			},
 			{
 				"rank": 31,
 				"name": "Theuzzito",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1146,
-				"value": 24994818108
+				"level": 1148,
+				"value": 25094041707
 			},
 			{
 				"rank": 32,
 				"name": "Horon Aoldas",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1141,
-				"value": 24664128976
+				"level": 1142,
+				"value": 24705252966
 			},
 			{
 				"rank": 33,
@@ -266,10 +266,18 @@
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
 				"level": 1134,
-				"value": 24207218913
+				"value": 24236133614
 			},
 			{
 				"rank": 34,
+				"name": "Aloshii",
+				"vocation": "Master Sorcerer",
+				"world": "Vunira",
+				"level": 1134,
+				"value": 24221282428
+			},
+			{
+				"rank": 35,
 				"name": "Rhuor",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
@@ -277,28 +285,20 @@
 				"value": 24206635589
 			},
 			{
-				"rank": 35,
-				"name": "Aloshii",
-				"vocation": "Master Sorcerer",
-				"world": "Vunira",
-				"level": 1134,
-				"value": 24176302693
-			},
-			{
 				"rank": 36,
 				"name": "Lord Zilez",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1106,
-				"value": 22485281867
+				"level": 1107,
+				"value": 22495387311
 			},
 			{
 				"rank": 37,
 				"name": "Isac Sorc",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1100,
-				"value": 22099161917
+				"level": 1102,
+				"value": 22230717476
 			},
 			{
 				"rank": 38,
@@ -313,8 +313,8 @@
 				"name": "Poszyty czarodziej",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1096,
-				"value": 21859351032
+				"level": 1098,
+				"value": 21978540639
 			},
 			{
 				"rank": 40,
@@ -329,8 +329,8 @@
 				"name": "Infernal Fluxen",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1086,
-				"value": 21284947047
+				"level": 1088,
+				"value": 21352618183
 			},
 			{
 				"rank": 42,
@@ -338,15 +338,15 @@
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
 				"level": 1073,
-				"value": 20527784057
+				"value": 20529444123
 			},
 			{
 				"rank": 43,
 				"name": "Rox Fox",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1059,
-				"value": 19714146034
+				"level": 1060,
+				"value": 19769465416
 			},
 			{
 				"rank": 44,
@@ -354,7 +354,7 @@
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
 				"level": 1047,
-				"value": 19026079593
+				"value": 19066052277
 			},
 			{
 				"rank": 45,
@@ -369,8 +369,8 @@
 				"name": "Eitsh",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1039,
-				"value": 18631034646
+				"level": 1040,
+				"value": 18644484014
 			},
 			{
 				"rank": 47,
@@ -378,23 +378,23 @@
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
 				"level": 1037,
-				"value": 18497822492
+				"value": 18517217683
 			},
 			{
 				"rank": 48,
 				"name": "Toxic Miiii",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1031,
-				"value": 18193285929
+				"level": 1032,
+				"value": 18213354392
 			},
 			{
 				"rank": 49,
 				"name": "Mango Mage",
 				"vocation": "Master Sorcerer",
 				"world": "Vunira",
-				"level": 1027,
-				"value": 17984003712
+				"level": 1028,
+				"value": 18013409129
 			},
 			{
 				"rank": 50,
